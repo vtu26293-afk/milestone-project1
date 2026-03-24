@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Module - Real-Time Event Sync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Main Module</h2>
+
+    <h3>Create Event</h3>
+    <input type="text" id="eventName" placeholder="Enter Event Name">
+    <button class="btn" onclick="addEvent()">Add Event</button>
+
+    <h3>Event Queue</h3>
+    <ul id="eventList"></ul>
+
+    <button class="btn" onclick="processEvents()">Start Processing</button>
+
+    <h3>Output</h3>
+    <div id="outputBox" class="output"></div>
+
+    <br><br>
+    <a href="login.html" class="btn">Logout</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

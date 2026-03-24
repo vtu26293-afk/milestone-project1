@@ -1,0 +1,8 @@
+.output {
+    background-color: #f8f9fc;
+    padding: 15px;
+    border-radius: 5px;
+    height: 120px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
